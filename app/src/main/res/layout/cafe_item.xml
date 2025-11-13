@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <ImageView
+            android:id="@+id/cafeImage"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Cafe Image"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <TextView
+            android:id="@+id/cafeTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Cafe Name"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            app:layout_constraintStart_toEndOf="@id/cafeImage"
+            app:layout_constraintTop_toTopOf="@id/cafeImage"
+            app:layout_constraintEnd_toStartOf="@id/favouriteIcon"
+            android:layout_marginStart="12dp"/>
+
+        <TextView
+            android:id="@+id/cafeCategory"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Category"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray"
+            app:layout_constraintStart_toStartOf="@id/cafeTitle"
+            app:layout_constraintTop_toBottomOf="@id/cafeTitle"
+            app:layout_constraintEnd_toStartOf="@id/favouriteIcon"/>
+
+        <TextView
+            android:id="@+id/cafeDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Short description goes here..."
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@id/cafeCategory"
+            app:layout_constraintTop_toBottomOf="@id/cafeCategory"
+            app:layout_constraintEnd_toStartOf="@id/favouriteIcon"
+            android:layout_marginTop="6dp"/>
+
+        <ImageView
+            android:id="@+id/favouriteIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_star_outline"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>
